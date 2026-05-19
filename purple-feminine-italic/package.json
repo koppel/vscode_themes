@@ -1,0 +1,42 @@
+{
+	"name":        "purple-feminine-italic",
+	"displayName": "Purple Feminine Italic",
+	"description": "A purple variant of Dark Feminine Italic.",
+	"publisher":   "Koppel",
+	"version":     "1.0.0",
+	"author": {
+		"name":  "Koppel",
+		"email": "developer@koppel.family",
+		"url":   "https://github.com/koppel/vscode_themes/purple-feminine-italic"
+	},
+	"engines": {
+		"vscode": "^1.39.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"balanced",
+		"colourful",
+		"dark",
+		"feminine",
+		"italic",
+		"medium contrast",
+		"pastel",
+		"pink",
+		"rainbow"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/koppel/vscode_themes/purple-feminine-italic"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Purple Feminine Italic",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Purple Feminine Italic-color-theme.json"
+			}
+		]
+	}
+}
